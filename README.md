@@ -32,11 +32,11 @@
 ## ✍️ Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [주니어 개발자 회고](https://nowgnas.github.io/posts/junior-developer-retrospect/)
 - [AI가 코드를 작성하는 시대, 우리는 무엇을 배워야 할까?](https://nowgnas.github.io/posts/learning-in-ai-era/)
 - [Harness Engineering은 선택이 아니라 필수일지도 모른다.](https://nowgnas.github.io/posts/agent-harness/)
 - [Gemini 3 Seoul Hackathon 참여 후기](https://nowgnas.github.io/posts/gemini-hackathon/)
 - [비회원 최근 본 상품 기능 설계하기](https://nowgnas.github.io/posts/recent-products/)
-- [캐시 전략과 요구사항에 맞는 캐시 전략 선택하기](https://nowgnas.github.io/posts/redis-cache/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [더 많은 글 보기](https://nowgnas.github.io/)
